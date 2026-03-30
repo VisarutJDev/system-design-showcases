@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(./node_modules/.bin/tailwindcss init:*)",
+      "Bash(find /DATA/AppData/big-bear-code-server/config/workspace/system-design-showcases -not -path */node_modules/* -type d -maxdepth 3)",
+      "Bash(grep -E \"\\\\.\\(ts|js|json|go|rs\\)$\")",
+      "Bash(find /DATA/AppData/big-bear-code-server/config/workspace/system-design-showcases/frontend/src -type f -name *.ts -o -name *.tsx)",
+      "Bash(find /DATA/AppData/big-bear-code-server/config/workspace/system-design-showcases -maxdepth 2 -not -path */node_modules/* -not -path */.agents/* -type d)"
+    ]
+  }
+}
